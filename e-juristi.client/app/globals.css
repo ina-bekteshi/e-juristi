@@ -1,0 +1,173 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* --- 2026 Luxury Editorial Law Theme (Light Mode) --- */
+  
+  /* BASE SURFACE: Ditch dead whites. We use an ultra-premium, hyper-clean warm limestone tint */
+  --background: oklch(0.992 0.003 45);       
+  --foreground: oklch(0.141 0.021 24);       /* Deep Onyx-Wine (Almost black, but structurally tinted with burgundy) */
+  
+  /* CARDS: Crisper contrast against the luxury limestone background */
+  --card: oklch(1 0 0);                     
+  --card-foreground: oklch(0.141 0.021 24);
+  
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.141 0.021 24);
+  
+  /* PRIMARY: Deep Velvet Imperial Burgundy (Used sparingly for maximum impact on hero text/actions) */
+  --primary: oklch(0.245 0.058 24);
+  --primary-foreground: oklch(0.992 0.003 45);
+  
+  /* SECONDARY: Modern Brushed Champagne Gold (Sleek, bright, metallic contrast) */
+  --secondary: oklch(0.812 0.082 85);
+  --secondary-foreground: oklch(0.141 0.021 24);
+  
+  /* MUTED ELEMENTS: Chromatically mapped to keep the palette sounding cohesive instead of muddy grey */
+  --muted: oklch(0.958 0.006 45);             
+  --muted-foreground: oklch(0.445 0.018 32);
+  
+  /* ACCENT: Ultra-light golden-silk glow for hover states, active badges, and focus tabs */
+  --accent: oklch(0.965 0.022 85);            
+  --accent-foreground: oklch(0.245 0.058 24);
+  
+  /* DESTRUCTIVE: Editorial Crimson */
+  --destructive: oklch(0.512 0.154 26);
+  --destructive-foreground: oklch(0.992 0.003 45);
+  
+  /* BORDERS: Razor-thin, sharp, clean hairlines */
+  --border: oklch(0.915 0.008 45);           
+  --input: oklch(0.915 0.008 45);
+  --ring: oklch(0.745 0.088 85);              
+  
+  /* MODERN INFOGRAPHICS / CHART PALETTE */
+  --chart-1: oklch(0.285 0.062 24);           /* Velvet Burgundy */
+  --chart-2: oklch(0.765 0.092 85);           /* Satin Champagne Gold */
+  --chart-3: oklch(0.455 0.045 35);           /* Vintage Editorial Rose */
+  --chart-4: oklch(0.265 0.038 145);          /* Modern Academic Slate Green */
+  --chart-5: oklch(0.612 0.042 75);           /* Warm Bronze */
+  
+  /* RADIUS: Reduced slightly further for a highly customized, boutique architectural layout */
+  --radius: 0.25rem;                       
+  
+  /* SIDEBAR: Monochromatic parchment workspace */
+  --sidebar: oklch(0.978 0.004 45);
+  --sidebar-foreground: oklch(0.141 0.021 24);
+  --sidebar-primary: oklch(0.245 0.058 24);
+  --sidebar-primary-foreground: oklch(0.992 0.003 45);
+  --sidebar-accent: oklch(0.938 0.015 85);
+  --sidebar-accent-foreground: oklch(0.245 0.058 24);
+  --sidebar-border: oklch(0.925 0.006 45);
+  --sidebar-ring: oklch(0.745 0.088 85);
+}
+
+.dark {
+  /* --- 2026 Luxury Editorial Law Theme (Dark Mode Overrides) --- */
+  --background: oklch(0.125 0.006 255);      /* Neutral graphite instead of wine tint */
+  --foreground: oklch(0.952 0.008 65);       /* Bright Clean Ivory */
+  
+  --card: oklch(0.165 0.006 255);            
+  --card-foreground: oklch(0.952 0.008 65);
+  
+  --popover: oklch(0.155 0.006 255);
+  --popover-foreground: oklch(0.952 0.008 65);
+  
+  /* In dark mode, Champagne Gold steps forward as the primary interactive glow */
+  --primary: oklch(0.812 0.082 85);           
+  --primary-foreground: oklch(0.095 0.008 24);
+  
+  --secondary: oklch(0.24 0.012 255);         
+  --secondary-foreground: oklch(0.952 0.008 65);
+  
+  --muted: oklch(0.19 0.008 255);
+  --muted-foreground: oklch(0.612 0.012 45);
+  
+  --accent: oklch(0.24 0.012 255);
+  --accent-foreground: oklch(0.812 0.082 85);
+  
+  --destructive: oklch(0.442 0.125 26);
+  --destructive-foreground: oklch(0.985 0.002 45);
+  
+  --border: oklch(0.29 0.01 255);
+  --input: oklch(0.29 0.01 255);
+  --ring: oklch(0.812 0.082 85);
+  
+  --chart-1: oklch(0.812 0.082 85);           
+  --chart-2: oklch(0.485 0.098 24);           
+  --chart-3: oklch(0.645 0.048 35);           
+  --chart-4: oklch(0.525 0.052 145);          
+  --chart-5: oklch(0.825 0.055 80);           
+  
+  --sidebar: oklch(0.11 0.006 255);
+  --sidebar-foreground: oklch(0.952 0.008 65);
+  --sidebar-primary: oklch(0.812 0.082 85);
+  --sidebar-primary-foreground: oklch(0.095 0.008 24);
+  --sidebar-accent: oklch(0.205 0.01 255);
+  --sidebar-accent-foreground: oklch(0.952 0.008 65);
+  --sidebar-border: oklch(0.245 0.01 255);
+  --sidebar-ring: oklch(0.812 0.082 85);
+}
+
+@theme inline {
+  /* --- THE ULTRA-MODERN TYPOGRAPHY SYSTEM --- */
+  /* Display/Headers: 'Playfair Display' or 'Fraunces' (High-fashion, sharp luxury legal serif) */
+  --font-serif: 'Fraunces', 'Playfair Display', serif;
+  
+  /* Body/Interface: 'Inter' or 'Geist' (Hyper-clean, razor-sharp modern tech sans) */
+  --font-sans: 'Inter', 'Geist', sans-serif;
+  
+  --font-mono: 'Geist Mono', monospace;
+  
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 1px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+  }
+  
+  /* Auto-inject the premium typography scaling */
+  h1, h2, h3, h4, .font-display {
+    @apply font-serif tracking-tight font-medium text-primary;
+  }
+}

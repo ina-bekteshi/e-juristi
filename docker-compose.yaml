@@ -1,0 +1,40 @@
+services:
+  frontend:
+    build:
+      context: ./e-juristi.client
+      dockerfile: Dockerfile
+    container_name: e-juristi-frontend
+    environment:
+      BACKEND_URL: http://backend:8000
+      NODE_ENV: production
+    ports:
+      - "3000:3000"
+    depends_on:
+      backend:
+        condition: service_healthy
+
+  backend:
+    build:
+      context: ./E-Juristi.Server
+      dockerfile: Dockerfile
+    container_name: e-juristi-backend
+    environment:
+      GROQ_API_KEY: ${GROQ_API_KEY}
+      ORS_API_KEY: ${ORS_API_KEY}
+      CHROMA_ANONYMIZED_TELEMETRY: "False"
+    volumes:
+      - ./chroma_db:/app/chroma_db
+    ports:
+      - "8000:8000"
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://localhost:8000/')",
+        ]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 60s

@@ -1,0 +1,153 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  /* --- Professional Law Theme: Burgundy & Gold (Light Mode Default) --- */
+  --background: oklch(0.99 0.005 60);       /* Soft parchment white, professional & low-glare */
+  --foreground: oklch(0.18 0.015 20);       /* Deep charcoal-burgundy ink for highly legible typography */
+  
+  --card: oklch(1 0 0);                     /* Pure white for card surfaces to pop from the background */
+  --card-foreground: oklch(0.18 0.015 20);
+  
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.18 0.015 20);
+  
+  /* Primary: Deep Royal Burgundy (Dominates Headers, Primary Buttons, Navigation) */
+  --primary: oklch(0.28 0.065 24);
+  --primary-foreground: oklch(0.98 0.01 60);
+  
+  /* Secondary: Matte Burnished Gold (Subtle Accents, Status Badges, Secondary Highlights) */
+  --secondary: oklch(0.78 0.095 82);
+  --secondary-foreground: oklch(0.22 0.05 24);
+  
+  --muted: oklch(0.95 0.01 45);             /* Soft warm gray for placeholder states and utility rows */
+  --muted-foreground: oklch(0.45 0.02 30);
+  
+  --accent: oklch(0.94 0.03 82);            /* Champagne gold tint for hover backgrounds and alert blocks */
+  --accent-foreground: oklch(0.28 0.065 24);
+  
+  /* Destructive: Controlled Legal Crimson */
+  --destructive: oklch(0.50 0.16 28);
+  --destructive-foreground: oklch(0.98 0.01 60);
+  
+  --border: oklch(0.89 0.015 50);           /* Muted hairline borders for a clean layout */
+  --input: oklch(0.89 0.015 50);
+  --ring: oklch(0.72 0.09 82);              /* Elegant gold halo for keyboard focus states */
+  
+  /* Editorial / Chart Colors */
+  --chart-1: oklch(0.32 0.08 24);           /* Deep Burgundy */
+  --chart-2: oklch(0.68 0.11 82);           /* Burnished Gold */
+  --chart-3: oklch(0.42 0.04 40);           /* Vintage Rose */
+  --chart-4: oklch(0.24 0.02 70);           /* Dark Academic Sage */
+  --chart-5: oklch(0.55 0.06 82);           /* Ochre */
+  
+  --radius: 0.375rem;                       /* Clean, sharp corners for a formal corporate structure */
+  
+  /* Sidebar Mapping (Parchment White and Deep Burgundy highlights) */
+  --sidebar: oklch(0.97 0.01 45);
+  --sidebar-foreground: oklch(0.18 0.015 20);
+  --sidebar-primary: oklch(0.28 0.065 24);
+  --sidebar-primary-foreground: oklch(0.98 0.01 60);
+  --sidebar-accent: oklch(0.90 0.03 82);
+  --sidebar-accent-foreground: oklch(0.28 0.065 24);
+  --sidebar-border: oklch(0.87 0.015 50);
+  --sidebar-ring: oklch(0.72 0.09 82);
+}
+
+.dark {
+  /* --- Dark Mode Fallback (Rich Obsidian Night & Ivory) --- */
+  --background: oklch(0.13 0.012 24);       
+  --foreground: oklch(0.94 0.01 60);        
+  
+  --card: oklch(0.16 0.015 24);             
+  --card-foreground: oklch(0.94 0.01 60);
+  
+  --popover: oklch(0.15 0.015 24);
+  --popover-foreground: oklch(0.94 0.01 60);
+  
+  --primary: oklch(0.82 0.10 82);           /* Gold steps up as primary element in dark mode */
+  --primary-foreground: oklch(0.11 0.01 24);
+  
+  --secondary: oklch(0.25 0.04 24);         
+  --secondary-foreground: oklch(0.94 0.01 60);
+  
+  --muted: oklch(0.20 0.015 24);
+  --muted-foreground: oklch(0.65 0.015 30);
+  
+  --accent: oklch(0.25 0.04 24);
+  --accent-foreground: oklch(0.82 0.10 82);
+  
+  --destructive: oklch(0.42 0.14 28);
+  --destructive-foreground: oklch(0.95 0.01 60);
+  
+  --border: oklch(0.25 0.02 24);
+  --input: oklch(0.25 0.02 24);
+  --ring: oklch(0.82 0.10 82);
+  
+  --chart-1: oklch(0.78 0.10 82);           
+  --chart-2: oklch(0.55 0.11 24);           
+  --chart-3: oklch(0.68 0.04 40);           
+  --chart-4: oklch(0.50 0.05 70);           
+  --chart-5: oklch(0.85 0.07 85);           
+  
+  --sidebar: oklch(0.11 0.01 24);
+  --sidebar-foreground: oklch(0.94 0.01 60);
+  --sidebar-primary: oklch(0.82 0.10 82);
+  --sidebar-primary-foreground: oklch(0.11 0.01 24);
+  --sidebar-accent: oklch(0.22 0.03 24);
+  --sidebar-accent-foreground: oklch(0.94 0.01 60);
+  --sidebar-border: oklch(0.22 0.02 24);
+  --sidebar-ring: oklch(0.82 0.10 82);
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: calc(var(--radius) - 1px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 2px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
