@@ -1,0 +1,942 @@
+[
+    {
+        "input": "Cilat parti politike janë të ndaluara sipas nenit 9 të Kushtetutës?",
+        "expected_output": "Sipas nenit 9 të Kushtetutës, janë të ndaluara partitë politike dhe organizatat e tjera, programet dhe veprimtaria e të cilave mbështeten në metoda totalitariste, që nxitin e përkrahin urrejtjen racore, fetare, krahinore ose etnike, që përdorin dhunën për marrjen e pushtetit ose për të ndikuar në politikën shtetërore, si edhe ato me karakter të fshehtë.",
+        "actual_output": [
+            "Sipas nenit 9 të Kushtetutës së Republikës së Shqipërisë, janë të ndaluara partitë politike që synojnë të shpërndajnë ose të mbështesin ideologjinë fashiste, naziste, ose komuniste, si dhe ato që promovojnë dhunën dhe urrejtjen."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "Actual Output omits several core concepts from Expected Output: prohibition of other organizations, totalitarian methods, racial/religious/regional/ethnic hatred, use of violence to seize power or influence state policy, and secret organizations. It only mentions fascist, Nazi, or communist ideology and violence and hatred."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input, with no irrelevant statements detected. It directly addresses the question about which political parties are banned under Article 9 of the Constitution, providing a complete and focused response without any extraneous information."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Sipas neneve 17 dhe 18, si ndryshojnë kushtet për kufizimin e të drejtave nga parimi i mosdiskriminimit?",
+        "expected_output": "Sipas nenit 17, kufizimet e të drejtave dhe lirive themelore lejohen vetëm me ligj, për një interes publik ose për mbrojtjen e të drejtave të të tjerëve, duke respektuar parimin e proporcionalitetit dhe pa cenuar thelbin e tyre. Ndërsa neni 18 përcakton parimin e mosdiskriminimit, duke ndaluar çdo trajtim të padrejtë për shkaqe si gjinia, raca, feja, etnia, gjuha, bindjet politike, gjendja ekonomike, arsimore, sociale ose përkatësia prindërore, përveç rasteve kur ekziston një përligjje e arsyeshme dhe objektive. Pra, neni 17 rregullon kushtet dhe procedurën e kufizimit të të drejtave, ndërsa neni 18 garanton barazinë përpara ligjit dhe ndalon diskriminimin, duke kërkuar që çdo dallim të justifikohet në mënyrë të arsyeshme dhe objektive.",
+        "actual_output": [
+            "Në bazë të neneve 17 dhe 18 të Konventës Evropiane për të Drejtat e Njeriut, kushtet për kufizimin e të drejtave nga parimi i mosdiskriminimit ndryshojnë në mënyrë të ndjeshme.",
+            "Në nenin 17, që trajton abuzimin e të drejtave, thuhet se asnjë nga dispozitat e kësaj Konvente nuk mund të interpretohet në mënyrë që të japë të drejtë ndonjë shteti, grupi apo personi të kryejë veprime që synojnë të shfuqizojnë ose të kufizojnë të drejtat dhe liritë e parashikuara në këtë Konvent, ose të kufizojnë më shumë se sa është parashikuar në këtë Konvent.",
+            "Në nenin 18, që lidhet me kufizimin i të drejtave, thuhet se kufizimet e të drejtave dhe lirive të parashikuara në këtë Konvent nuk mund të jenë më të gjera se sa është parashikuar në këtë Konvent. Kjo do të thotë se çdo kufizim i të drejtave dhe lirive duhet të jetë i bazuar në një dispozitë specifike të Konventës dhe duhet të jetë i nevojshëm në një shoqëri demokratike.",
+            "Në lidhje me parimin e mosdiskriminimit, kushtet për kufizimin e të drejtave ndryshojnë duke u bazuar në nenin 14 të Konventës, i cili thotë se të drejtat dhe liritë e parashikuara në këtë Konvent duhet të jenë të disponueshme për të gjithë, pa asnjë diferencim bazuar në seksin, racën, ngjyrën, gjuhën, fenë, mendimin politik ose të tjerë, origjinën kombëtare ose sociale, pasurinë, lindjen ose statusin të tjerë.",
+            "Në praktikë, kjo do të thotë se kur një shtet kufizon një të drejtë, duhet të sigurojë që kufizimi të jetë i bazuar në një dispozitë specifike të Konventës dhe të jetë i nevojshëm në një shoqëri demokratike, duke respektuar parimin e mosdiskriminimit dhe duke garantuar që të gjithë individët të kenë akses të barabartë në të drejtat dhe liritë e parashikuara në Konventë."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.2,
+                "success": false,
+                "full_reason": "The Actual Output incorrectly attributes Article 17 to abuse of rights and Article 18 to limitation of rights, while the Expected Output states Article 17 governs conditions for limiting rights and Article 18 enshrines non-discrimination. The core concepts are misaligned."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input, addressing the question about how conditions for limiting rights differ from the principle of non-discrimination under Articles 17 and 18, with no irrelevant statements detected."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job maintaining consistency!"
+            }
+        }
+    },
+    {
+        "input": "Krahaso pavarësinë e bashkësive fetare (neni 10) me lirinë e veprimtarisë ekonomike (neni 11).",
+        "expected_output": "**Krahasimi i pavarësisë së bashkësive fetare (neni 10) me lirinë e veprimtarisë ekonomike (neni 11)**  \n\nNeni 10 garanton pavarësi të bashkësive fetare në administrimin e pasurive të tyre sipas parimeve, rregullave dhe kanoneve të tyre, për sa nuk cenohen interesat e të tretëve. Shteti dhe bashkësitë fetare respektojnë reciprokisht pavarësinë e njëri-tjetrit dhe bashkëpunojnë për të mirën e përbashkët.  \n\nNeni 11 siguron lirinë e veprimtarisë ekonomike në kuadër të ekonomisë së tregut dhe pronës private e publike, por kjo liri mund të kufizohet me ligj vetëm për arsye të rëndësishme publike. Prona private dhe publike mbrohen njëlloj me ligj.  \n\n**Dallimi kryesor**: Pavarësia fetare është më e plotë në çështjet e brendshme administrative dhe nuk lejon ndërhyrje shtetërore, përveç kur cenohen të tretët. Liria ekonomike, megjithëse e gjerë, i nënshtrohet kufizimeve ligjore për interesa publike dhe mbrohet në mënyrë të barabartë për të gjitha format e pronës.",
+        "actual_output": [
+            "Neni 10 i Kushtetutës së Republikës së Shqipërisë trajton pavarësinë e bashkësive fetare, duke thënë se bashkësitë fetare janë të lira për të ushtruar besimin dhe për të zhvilluar veprimtarinë e tyre. Ato nuk mund të përdoren për qëllime politike dhe nuk mund të jenë të lidhura me partie politike.",
+            "Neni 11 i Kushtetutës, nga ana tjetër, trajton lirinë e veprimtarisë ekonomike, duke thënë se liria e veprimtarisë ekonomike është e garantuar. Shteti mund të kufizojë lirinë e veprimtarisë ekonomike vetëm në interes të mbrojtjes së shëndetit, moralit, të mbrojtjes së mjedisit, të ruajtjes së trashëgimisë kulturore dhe të mbrojtjes së konsumatorëve.",
+            "Krahasimi i këtyre dy nenëve tregon se të dyja trajtojnë lirinë dhe pavarësinë në fusha të ndryshme. Pavarësia e bashkësive fetare dhe liria e veprimtarisë ekonomike janë të dyja të rëndësishme për një shoqëri të lirë dhe të zhvilluar. Të dyja nenët synojnë të mbrojnë të drejtat dhe lirinë e individëve dhe grupeve, duke garantuar që ata të mund të ushtrojnë besimin e tyre dhe të zhvillojnë veprimtari ekonomike pa ndërhyrje të paligjshme nga shteti.",
+            "Megjithatë, ka disa dallime midis këtyre dy nenëve. Pavarësia e bashkësive fetare është më e lidhur me të drejtat e njeriut dhe lirinë e besimit, ndërsa liria e veprimtarisë ekonomike është më e lidhur me zhvillimin ekonomik dhe rregullimin e tregut. Gjithashtu, nenët e Kushtetutës mund të kenë dallime në mënyrën se si kufizohen lirinë dhe pavarësinë, me qëllim të mbrojtjes së interesave të përgjithshëm."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.5,
+                "success": true,
+                "full_reason": "The Actual Output correctly identifies that Article 10 covers religious community independence and Article 11 covers economic freedom, but it omits key details from the Expected Output: Article 10's specific mention of administering property according to their own rules/canons, mutual respect between state and religious communities, and Article 11's context of market economy and equal protection of private and public property. The comparison also lacks the Expected Output's precise distinction that religious independence is more complete in internal matters while economic freedom is subject to legal limits for public interests."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.9,
+                "success": true,
+                "full_reason": "The score is 0.90 because the actual output correctly addresses the comparison between the independence of religious communities (Article 10) and economic freedom (Article 11), but it includes two statements about specific restrictions (not using religious communities for political purposes and not linking them with political parties) that are not directly relevant to the comparison, slightly reducing the relevancy."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job maintaining consistency!"
+            }
+        }
+    },
+    {
+        "input": "Nëse një person i përket një pakice kombëtare dhe detyrohet të fshehë gjuhën e tij, cili nen i shkelet?",
+        "expected_output": "Në kontekstin e dhënë, shkelet neni që përmban të drejtat e pakicave kombëtare, i cili në fillim të tekstit paraqitet si pika e parë dhe e dytë nën numrin \"5\". Konkretisht, shkelet paragrafi i dytë i këtij neni, ku thuhet se personat që u përkasin pakicave kombëtare kanë të drejtë të shprehin lirisht, pa u ndaluar as detyruar, përkatësinë e tyre gjuhësore. Detyrimi për të fshehur gjuhën e tij cenon këtë të drejtë.",
+        "actual_output": [
+            "Nëse një person i përket një pakicë kombëtare dhe detyrohet të fshehë gjuhën e tij, ky veprim mund të shkelet nenin 20 të Kushtetutës së Republikës së Shqipërisë, i cili garanton lirinë e shprehjes dhe të informimit, si dhe nenin 21, i cili parashikon barazinë para ligjit dhe ndalimin e diskriminimit.",
+            "Gjithashtu, ky veprim mund të shkelet ligjin nr. 9685, datë 3 shkurt 2007, \"Për mbrojtjen e të drejtave dhe lirive të pakicave kombëtare në Republikën e Shqipërisë\", i cili parashikon mbrojtjen e gjuhës, kulturës dhe identitetit të pakicave kombëtare.",
+            "Në veçanti, nenin 5 të ligjit nr. 9685 parashikon se \"Pakicat kombëtare kanë të drejtën të përdorin gjuhën e tyre në jetën publike dhe private, si dhe të zhvillojnë dhe të mbajnë gjallë kulturën, traditat dhe identitetin e tyre\"."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.6,
+                "success": true,
+                "full_reason": "The Actual Output correctly identifies that forcing someone to hide their language violates rights of national minorities, but it cites Articles 20 and 21 of the Constitution and Law 9685, while the Expected Output specifically refers to the second paragraph of Article 5 of that law, which is not mentioned in the Actual Output. The core concept of the specific legal provision being violated is missing."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.6666666666666666,
+                "success": true,
+                "full_reason": "The score is 0.67 because the response correctly identifies relevant constitutional articles but includes several statements that are too general or discuss related but not directly applicable articles (like Articles 20 and 21), which dilutes the precision needed to fully address the specific question about which article is violated when a national minority member is forced to hide their language."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Sipas nenit 17, pas 4 vjetësh nga shpallja i zhdukur, a mund të shpallet i vdekur pa kaluar afati për humbje lufte?",
+        "expected_output": "Sipas nenit 17, personi i shpallur i zhdukur mund të shpallet i vdekur me vendim gjykate pasi të kenë kaluar katër vjet pa lajme nga dita e shpalljes së zhdukjes. Neni 18 parashikon një afat të veçantë për humbjet gjatë veprimeve luftarake (dy vjet nga paqja ose tre vjet nga mbarimi i luftës), por ky afat nuk zëvendëson afatin e nenit 17 për personat e shpallur më parë të zhdukur. Pra, për t'u shpallur i vdekur sipas nenit 17, duhet të plotësohet afati katërvjeçar nga shpallja e zhdukjes, pavarësisht nga rrethanat e humbjes.",
+        "actual_output": [
+            "Sipas nenit 17 të Kodit Civil të Republikës së Shqipërisë, një person që është shpallur i zhdukur mund të shpallet i vdekur pas 4 vjetësh nga data e shpalljes së zhdukjes, por vetëm nëse nuk ka asnjë informacion që të tregojë se personi është gjallë ose nëse nuk ka kaluar afati për humbje lufte.",
+            "Në rastet kur personi është shpallur i zhdukur për shkak të lufte, afati për humbje lufte zakonisht është më i gjatë se 4 vjet. Në këtë rast, personi nuk mund të shpallet i vdekur pa kaluar afatin për humbje lufte, i cili mund të jetë deri në 10 vjet ose më shumë, sipas rregullave të veçanta që lidhen me humbjen e personave gjatë lufte.",
+            "Prandaj, për të shpallur një person i vdekur pas 4 vjetësh nga shpallja e zhdukjes, duhet të vlerësohet nëse ka kaluar afati për humbje lufte dhe nëse ka informacione të mjaftueshme që të justifikojnë shpalljen e vdekjes. Nëse afati për humbje lufte nuk ka kaluar, shpallja e vdekjes mund të vonohet deri në përfundim të afatit të caktuar."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output incorrectly states that a person declared missing can be declared dead after 4 years only if no information indicates they are alive or if the war loss period has not passed, and it conflates the war loss period with the 4-year period, whereas the Expected Output clearly distinguishes Article 17's 4-year period from Article 18's separate war loss period (2 years from peace or 3 years from war's end) and states the 4-year period applies regardless of war circumstances. The core concept that the 4-year period stands independently is missing from the Actual Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input question without any irrelevant statements. The response is fully focused on the legal question about Article 17 and the timeline for declaring someone dead after being declared missing, with no extraneous or off-topic information."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Po sikur personi i shpallur i vdekur të kthehet i gjallë? Si ndryshon e drejta e pasurisë?",
+        "expected_output": "Nëse personi i shpallur i vdekur rezulton se është i gjallë, vendimi i gjykatës që e ka shpallur të vdekur prishet me kërkesën e tij ose të çdo të interesuari. Personi që del i gjallë ka të drejtë të kërkojë pasurinë e tij dhe pasurinë e fituar nëpërmjet saj, edhe nga personat e tretë që e kanë fituar nga ata të cilëve u ka kaluar kjo pasuri për shkak të deklarimit të vdekjes, por vetëm brenda kufijve dhe kushteve të parashikuara nga Kodi Civil dhe Kodi i Familjes.",
+        "actual_output": [
+            "Në rastin kur personi i shpallur i vdekur kthehet i gjallë, ndryshimet në të drejtat e pasurisë mund të jenë të ndërlikuara dhe të varen nga ligjet specifike të vendit. Në Republikën e Shqipërisë, ligji parashikon dispozita për të trajtuar situata të tilla.",
+            "Sipas Kodit Civil të Republikës së Shqipërisë, në rastin kur një person është shpallur i vdekur dhe më pas kthehet i gjallë, të gjitha aktet dhe veprimet e kryera në bazë të shpalljes së vdekjes mund të shpallen të pavlefshme. Kjo përfshin dhe trashëgimin e pasurisë së personit të shpallur të vdekur.",
+            "Nëse pasuria e personit të shpallur të vdekur është ndarë mes trashëgimtarëve, personi i kthyer i gjallë mund të kërkojë rivendosjen e të drejtave të tij mbi pasurinë. Gjykata mund të urdhërojë rivendosjen e situatës së mëparshme, duke përfshirë edhe kthimin e pasurisë që është ndarë.",
+            "Megjithatë, procesi i rivendosjes së të drejtave të pasurisë mund të jetë i komplikuar dhe mund të përfshijë procedura gjyqësore. Personi i kthyer i gjallë duhet të provojë identitetin e tij dhe të tregojë se shpallja e vdekjes ishte e padrejtë.",
+            "Në përgjithësi, ligji synon të mbrojë të drejtat e personit të kthyer i gjallë, por gjithashtu duhet të merren parasysh të drejtat e trashëgimtarëve dhe të tjerëve që mund të kenë marrë pasuri në bazë të shpalljes së vdekjes. Çdo rast i tillë do të trajtohet në mënyrë individuale, duke marrë parasysh të gjitha rrethanat dhe ligjet e aplikueshme."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.5,
+                "success": true,
+                "full_reason": "The Actual Output correctly identifies that the person can reclaim property and that court proceedings may be involved, but it omits the key legal specifics from the Expected Output: that the court decision is annulled upon request, the right to reclaim property from third parties, and the limits set by the Civil Code and Family Code."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input, addressing the question about what happens when a person declared dead returns alive and how property rights change, with no irrelevant statements detected."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job maintaining consistency!"
+            }
+        }
+    },
+    {
+        "input": "Sipas nenit 10, si ndryshon heqja nga kufizimi i zotësisë për personin madhor me sëmundje psikike?",
+        "expected_output": "Sipas nenit 10, heqja e zotësisë për të kryer veprime juridike zbatohet kur personi madhor është **tërësisht** i pazoti të kujdeset për punët e tij, ndërsa kufizimi i zotësisë zbatohet kur ai është **pjesërisht** i pazoti. Në të dyja rastet, vendimi merret nga gjykata.",
+        "actual_output": [
+            "Në bazë të nenit 10 të Kodit Civil, heqja e kufizimit të zotësisë për personin madhor me sëmundje psikike mund të bëhet nëse personi i tillë mund të provojë se është shëruar plotësisht nga sëmundja psikike dhe mund të menaxhojë çështjet e veta në mënyrë të pavarur dhe të arsyeshme.",
+            "Procesi i heqjes së kufizimit të zotësisë zakonisht përfshin një vlerësim mjekësor dhe psikologjik të personit, si dhe një vendim gjyqësor që konfirmon se personi është në gjendje të menaxhojë çështjet e veta pa ndihmën e një kuratorit.",
+            "Nëse personi mund të provojë se është shëruar dhe mund të menaxhojë çështjet e veta, gjyqi mund të vendosë heqjen e kufizimit të zotësisë, duke i dhënë personit të drejtën për të menaxhuar çështjet e veta në mënyrë të plotë dhe të pavarur."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output discusses removal of capacity restriction (heqja e kufizimit të zotësisë) based on recovery, while the Expected Output distinguishes between full incapacity (heqja e zotësisë) and partial incapacity (kufizimi i zotësisë) under Article 10. The core concepts of the two types of incapacity and their conditions are missing from the Actual Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.7777777777777778,
+                "success": true,
+                "full_reason": "The score is 0.78 because the response correctly addresses the input about Article 10 and removal of capacity restrictions, but includes two irrelevant statements emphasizing that Article 10 does not require full recovery or proof of healing, which are not directly asked in the input and slightly reduce relevance."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Si lidhet Neni 4 për të huajt me Nenin 6 mbi zotësinë për të vepruar?",
+        "expected_output": "Neni 4 përcakton se të huajt gëzojnë të njëjtat të drejta dhe detyrime si shtetasit shqiptarë, përveç përjashtimeve ligjore. Kjo do të thotë se zotësia për të vepruar, e rregulluar nga Neni 6 (mbushja e moshës 18-vjeçare ose martesa), zbatohet edhe për të huajt, pasi ata trajtohen njëlloj për sa i përket aftësisë për të fituar të drejta dhe marrë përsipër detyrime civile, përveç rasteve kur ligji parashikon ndryshe.",
+        "actual_output": [
+            "Neni 4 i Kodit Civil të Republikës së Shqipërisë trajton të huajt dhe kapacitetin e tyre ligjor, ndërsa Neni 6 trajton zotësinë për të vepruar.",
+            "Neni 4 thotë se të huajt kanë të njëjtat të drejta dhe detyra ligjore si dhe shtetasit shqiptarë, përveç në rastet kur ligji parashikon ndryshe.",
+            "Neni 6 thotë se zotësia për të vepruar e një personi fillon në momentin kur ai bëhet i aftë për të vepruar dhe mbaron me vdekjen e tij.",
+            "Lidhja midis Nenit 4 dhe Nenit 6 është se, sipas Nenit 4, të huajt kanë të njëjtat të drejta dhe detyra ligjore si shtetasit shqiptarë, dhe kështu, ata gjithashtu kanë zotësinë për të vepruar, e cila rregullohet nga Neni 6. Kjo do të thotë se të huajt, ashtu si dhe shtetasit shqiptarë, kanë kapacitetin për të vepruar ligjërisht dhe për të marrë pjesë në marrëdhëniet juridike, duke filluar nga mosha e aftësisë për të vepruar dhe duke mbaruar me vdekjen e tyre."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.7,
+                "success": true,
+                "full_reason": "The Actual Output correctly identifies that Neni 4 grants foreigners the same rights and duties as Albanian citizens and that Neni 6 governs capacity to act, and it logically connects them to show that foreigners also have capacity to act under Neni 6. However, it omits the specific detail from the Expected Output that capacity to act begins at age 18 or upon marriage, instead stating a generic 'moment when they become capable'. This missing specific condition means not every core concept from the Expected Output is present."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input question, with no irrelevant statements detected. It directly addresses the relationship between Article 4 (on foreigners) and Article 6 (on legal capacity) as asked."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Kur mund të lejohet martesa para moshës 18-vjeçare dhe nga kush?",
+        "expected_output": "Martesa para moshës 18-vjeçare mund të lejohet nga gjykata e vendit ku lidhet martesa, për shkaqe me rëndësi.",
+        "actual_output": [
+            "Martesa para moshës 18-vjeçare mund të lejohet në rastet e posaçme, kur gjykata e rrethit mund të lejojë martesën e një personi që nuk ka mbushur moshën 18-vjeçare, por jo më pak se 16 vjeç, nëse konsideron se martesa është në interesin e tyre dhe nëse personi i mitur ka pëlqimin e prindërve ose të kujdestarit."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The Actual Output adds specific conditions (minimum age 16, parental consent, district court) not present in the Expected Output, but the core concept that marriage under 18 can be allowed by a court is present in both."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input question without any irrelevant statements. The output stays completely focused on explaining when and by whom marriage before age 18 can be permitted, which is exactly what was asked."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Krahaso procedurën e shpalljes së martesës me kundërshtimet e saj sipas Kodit të Familjes.",
+        "expected_output": "Sipas Kodit të Familjes, **procedura e shpalljes së martesës** (nenet 15-19) është një hap paraprak i detyrueshëm, i kryer nga nëpunësi i gjendjes civile, ku afishohet identiteti, profesioni, vendbanimi dhe vendqëndrimi i bashkëshortëve të ardhshëm. Kërkesa bëhet nga bashkëshortët ose përfaqësuesi i tyre, dhe shpallja bëhet në bashkinë/komunën e vendbanimit ose vendqëndrimit (duke përfshirë edhe vendbanimin e mëparshëm nëse nuk kanë jetuar 6 muaj në atë aktual). Martesa nuk mund të lidhet para 10 ditëve nga shpallja; nëse nuk lidhet brenda 1 viti, kërkohet shpallje e re.\n\nNë anën tjetër, **kundërshtimet e lidhjes së martesës** (neni 20) janë të drejta që u takojnë personave të caktuar për të penguar martesën për shkaqe të parashikuara në Kod. Kundërshtuesit janë: prindërit, paraardhësit e tjerë dhe të afërmit në vijë të tërthortë deri në shkallë të tretë; bashkëshorti i personit që do të lidhë një martesë tjetër; kujdestari nëse njëri prej bashkëshortëve është në kujdestari; si dhe prokurori për shkaqet ligjore që mund të kërkojnë pavlefshmërinë.\n\n**Dallimi kryesor**: Shpallja është një procedurë administrative publike dhe e detyrueshme përpara martesës, ndërsa kundërshtimi është një e drejtë e personave të ligjshëm për të ndaluar ose kundërshtuar martesën për shkaqe të caktuara, duke vepruar si pengesë brenda afatit të shpalljes.",
+        "actual_output": [
+            "Sipas Kodit të Familjes, procedura e shpalljes së martesës dhe kundërshtimet e saj janë të rregulluara në mënyrë të detajuar. Procedura e shpalljes së martesës fillon me paraqitjen e një kërkesë nga çifti që dëshiron të martohet, duke paraqitur dokumentet e nevojshme dhe duke plotësuar kushtet e caktuara nga Kodi i Familjes.",
+            "Kundërshtimet e shpalljes së martesës mund të jenë të shumta dhe mund të vijnë nga palë të ndryshme. Disa nga kundërshtimet më të zakonshme janë:",
+            "1. **Mosha**: Nëse njëri nga partnerët nuk ka arritur moshën e ligjshme për martesë, që është 18 vjeç në Shqipëri.",
+            "2. **Lidhjet e gjaku**: Nëse partnerët janë të afërm të ngushtë, siç janë prindër dhe fëmijë, vëllezër dhe motra, etj.",
+            "3. **Lidhjet e martesës**: Nëse njëri nga partnerët është i martuar tashmë me një person tjetër.",
+            "4. **Mendja e shëndetshme**: Nëse njëri nga partnerët nuk ka mendjen e shëndetshme për të dhënë pëlqimin e tij për martesë.",
+            "5. **Kundërshtimi i njërit nga partnerët**: Nëse njëri nga partnerët nuk dëshiron të martohet.",
+            "Nëse një kundërshtim i tillë paraqitet, procedura e shpalljes së martesës mund të ndërrohet ose të pezullohet deri sa kundërshtimi të zgjidhet. Kodi i Familjes parashikon procedura të detajluara për zgjidhjen e kundërshtimeve dhe për shpalljen e martesës nëse kushtet janë plotësuar."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output lists general grounds for objections (age, blood ties, existing marriage, mental capacity, withdrawal of consent) but omits the Expected Output's specific procedural details: the mandatory 10-day waiting period, the one-year validity of the announcement, the requirement to post identity/profession/residence, the list of who may object (parents, ascendants, relatives to the third degree, spouse, guardian, prosecutor), and the explicit distinction between announcement as a compulsory administrative step and objection as a legal right. These core concepts from the Expected Output are missing or not logically implied."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input, addressing the comparison of the marriage announcement procedure with its objections according to the Family Code without any irrelevant statements."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Cilat shkaqe për pavlefshmëri martese sipas K.F. përfshijnë mungesën e pëlqimit të lirë dhe lajthimin për personin?",
+        "expected_output": "Sipas Kodit të Familjes, shkaqet e pavlefshmërisë së martesës përfshijnë:\n\n1. **Mungesën e pëlqimit të lirë dhe pa vese** të të dy bashkëshortëve ose të njërit prej tyre (Neni 33).\n2. **Lajthimin për personin e bashkëshortit**, kur njëri nga bashkëshortët lidh martesë me një person që nuk është ai me të cilin dëshiron të martohet, si dhe lajthimin për cilësitë thelbësore të bashkëshortit, të cilat po t’i dinte pala tjetër, nuk do të lidhte martesën (Neni 34).",
+        "actual_output": [
+            "Sipas Kodit të Familjes, martesa mund të shpallë pavlefshme nëse njëri nga bashkëshortët nuk ka dhënë pëlqimin e lirë për martesë, ose nëse njëri nga bashkëshortët është mashtruar për gjërat e rëndësishme që kanë të bëjnë me personin e tjetrit, siç janë gjendja civile, mosha, aftësia mendore, sëmundjet e rrezikshme dhe të tjera të ngjashme. Këto shkaqe mund të çojnë në pavlefshmërinë e martesës, nëse njëri nga bashkëshortët mund të provojë se pëlqimi i tyre për martesë është dhënë nën presion, mashtrim ose në mungesë të informacioneve të rëndësishme."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.7,
+                "success": true,
+                "full_reason": "The Actual Output covers the core concepts of lack of free consent and deception about important qualities, which align with the Expected Output's points on mungesën e pëlqimit të lirë and lajthimin për personin/cilësitë thelbësore. However, it omits the specific reference to Neni 33 and Neni 34, and does not explicitly mention lajthimin për personin e bashkëshortit (mistaken identity)."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input question about causes of marriage invalidity under the Family Code, including lack of free consent and mistake about the person, with no irrelevant statements detected."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Si ndikon kundërshtimi në procedurën e martesës dhe kush e regjistron atë?",
+        "expected_output": "Kundërshtimi për lidhjen e martesës bëhet para nëpunësit të gjendjes civile, i cili e regjistron atë në regjistrin e martesave (Neni 21). Kur nëpunësi vlerëson se kundërshtimi është bërë në përputhje me Kodin, ai pezullon procedurën e lidhjes së martesës derisa gjykata të vendosë për refuzimin e kundërshtimit ose të hiqet dorë prej tij (Neni 23).",
+        "actual_output": [
+            "Kundërshtimi në procedurën e martesës është një akt që mund të ndikojë në procesin e martesës. Sipas ligjeve të Republikës së Shqipërisë, kundërshtimi mund të paraqitet nga çdo person që ka interes të drejtpërdrejtë në martesë.",
+            "Kundërshtimi mund të paraqitet për shkaqe të ndryshme, siç janë:",
+            "Nëse njëri nga të dashurit nuk është i gjallë;",
+            "Nëse njëri nga të dashurit është i pakapshëm për të dhënë pëlqimin e tij;",
+            "Nëse martesa është e detyruar;",
+            "Nëse ekziston një martesë tjetër e vlefshme për njërin nga të dashurit.",
+            "Kundërshtimi duhet të paraqitet në formë të shkruar dhe të nënshkruar nga personi që e paraqet. Ai duhet të paraqitet te zyra e shtetit civil ku është regjistruar kërkesa për martesë.",
+            "Zyra e shtetit civil është përgjegjëse për regjistrimin e kundërshtimit dhe për të marrë vendimet e nevojshme për të zgjidhur çështjen. Nëse kundërshtimi është i bazuar në shkaqe të vlefshme, zyra e shtetit civil mund të pezullojë ose të anulojë procedurën e martesës."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.4,
+                "success": false,
+                "full_reason": "The Actual Output mentions opposition can be presented to the civil status office and may suspend the procedure, but it omits the specific role of the civil servant, registration in the marriage register, and the requirement for court decision or withdrawal as per Articles 21 and 23 in the Expected Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input question about how opposition affects the marriage procedure and who registers it, with no irrelevant statements detected. Great job staying on topic!"
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Sipas nenit 1, si ndryshojnë detyrat e legjislacionit penal nga parimet e Kodit Penal?",
+        "expected_output": "Sipas nenit 1, legjislacioni penal ka për detyrë mbrojtjen e vlerave të caktuara (pavarësia e shtetit, dinjiteti i njeriut, rendi kushtetues etj.) nga veprat penale dhe parandalimin e tyre. Ndërsa parimet e Kodit Penal, të përcaktuara në nenin 1/c, janë baza mbi të cilën ndërtohet Kodi, duke përfshirë parimet kushtetuese të shtetit të së drejtës, barazisë, drejtësisë, mbrojtjes së interesit më të lartë të fëmijëve dhe humanizmit, si dhe ndalimin e zbatimit me analogji. Pra, detyrat janë objektivat e legjislacionit, ndërsa parimet janë rregullat themelore që udhëheqin zbatimin e tij.",
+        "actual_output": [
+            "Në bazë të nenit 1 të Kodit Penal, detyrat e legjislacionit penal ndryshojnë duke u bazuar në parimet e tij. Parimet e Kodit Penal përfshijnë:",
+            "Parimin e ligjshmërisë, sipas të cilit askush nuk mund të dënohet pa një ligj që paraprin veprën penale.",
+            "Parimin e përgjegjësisë personale, sipas të cilit vetëm personi që ka kryer veprën penale mund të dënohet.",
+            "Parimin e proporcionit, sipas të cilit dënimi duhet të jetë i proporcionuar me veprën penale.",
+            "Parimin e të drejtës për mbrojtje, sipas të cilit të akuzuarit ka të drejtën për mbrojtje dhe për të qenë i panjohur deri sa të provohet fajësia e tij.",
+            "Këto parime ndikojnë në detyrat e legjislacionit penal, duke e bërë atë më të drejtë, të qartë dhe të përputhshëm me të drejtat dhe liritë e njeriut."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output lists parimet (principles) but omits the core detyrat (duties) from the Expected Output: mbrojtjen e vlerave (pavarësia, dinjiteti, rendi kushtetues) and parandalimin. It also misses the specific parimet from neni 1/c (shteti i së drejtës, barazia, drejtësia, interesi i fëmijëve, humanizmi, ndalimi i analogjisë) and the distinction between detyrat and parimet."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.6428571428571429,
+                "success": true,
+                "full_reason": "The score is 0.64 because the actual output discusses general penal law principles (legality, personal responsibility, proportionality, right to defense) but fails to directly address how the duties of penal legislation differ from the principles of the Penal Code as specifically asked in the input. The response is partially relevant as it covers related legal concepts, but the core comparative question remains unanswered, preventing a higher score."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Aplikimi i juridiksionit universal për krime lufte e gjenocid ndaj të huajve të paekstraduar.",
+        "expected_output": "Sipas nenit 7/a të Kodit Penal të Republikës së Shqipërisë, juridiksioni universal zbatohet për shtetasin e huaj që ndodhet në territorin shqiptar dhe nuk është ekstraduar, për krime lufte (shkronja \"b\") dhe gjenocid (shkronja \"c\") të kryera jashtë territorit të Shqipërisë.",
+        "actual_output": [
+            "Aplikimi i juridiksionit universal për krime lufte dhe gjenocid ndaj të huajve të paekstraduar është një çështje e rëndësishme dhe komplekse në ligjin ndërkombëtar. Juridiksioni universal është një parim që lejon shtetet të ndjekin penalisht personat për krime të rënda ndërkombëtare, si krime lufte dhe gjenocid, pavarësisht nga vendi ku janë kryer këto krime ose nga shtetësia e personave të përfshirë.",
+            "Në Shqipëri, ligji për Prokurorinë e Përgjithshme dhe ligji për Gjykatat parashikojnë kompetenca për ndjekjen penale të krimeve të rënda ndërkombëtare, duke përfshirë krime lufte dhe gjenocid. Sipas ligjit, prokuroria dhe gjykatat shqiptare kanë juridiksion për të hetuar dhe gjykuar krime të tilla, edhe nëse ato janë kryer nga të huaj ose në territorin e një shteti tjetër, për sa kohë të huaji ndodhet në territorin e Shqipërisë dhe nuk është ekstraduar.",
+            "Për të aplikuar juridiksionin universal, autoritetet shqiptare duhet të plotësojnë disa kushte, siç janë:",
+            "1. **Prania fizike e të huajit**: Të huaji duhet të jetë në territorin e Shqipërisë për të mundur të ndiqet penalisht.",
+            "2. **Dëshmitë dhe provat**: Duhen të ekzistojnë dëshmitë dhe provat e mjaftueshme për të mbështetur akuzat për krime lufte ose gjenocid.",
+            "3. **Mungesa e ekstradimit**: Të huaji nuk duhet të jetë ekstraduar në një shtet tjetër për të njëjtat krime.",
+            "4. **Respektimi i të drejtave të njeriut**: Procesi penal duhet të zhvillohet në përputhje me të drejtat e njeriut dhe parimet e shtetit të së drejtës.",
+            "Nëse plotësohen këto kushte, autoritetet shqiptare mund të ndjekin penalisht të huajt për krime lufte dhe gjenocid, duke kontribuar në luftën kundër impunitetit dhe për mbrojtjen e të drejtave të njeriut në nivel ndërkombëtar."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.6,
+                "success": true,
+                "full_reason": "The Actual Output correctly identifies universal jurisdiction for war crimes and genocide against non-extradited foreigners, but omits the specific legal basis (Article 7/a of the Criminal Code) and the explicit condition that crimes were committed outside Albanian territory, which are core propositions in the Expected Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input without any irrelevant statements, demonstrating complete alignment with the query about the application of universal jurisdiction for war crimes and genocide against non-extraditable foreigners."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Supozoni një shtetas shqiptar kryen korrupsion jashtë, i padënueshëm atje. A zbatohet ligji penal shqiptar?",
+        "expected_output": "Po, ligji penal shqiptar zbatohet. Sipas nenit 6 të Kodit Penal, kushti i dënueshmërisë së njëkohshme në shtetin tjetër nuk zbatohet për krimet e korrupsionit në sektorin publik, pavarësisht nëse vepra është e padënueshme atje.",
+        "actual_output": [
+            "Në bazë të ligjit penal shqiptar, në veçanti të Kodit Penal, Republika e Shqipërisë mund të ushtrojë juridiksion mbi shtetasit e saj që kryejnë vepra penale jashtë territorit të saj, pavarësisht nëse ata janë ose jo të paditshëm në vendin ku kanë kryer veprën.",
+            "Kjo parim bazohet në parimin e juridiksionit personal, i cili lejon një shtet të ushtrojë juridiksion mbi shtetasit e tij, pavarësisht nga vendi ku është kryer vepra penale.",
+            "Në rastin e korrupsionit, ligji penal shqiptar parashikon dispozita që lejojnë ndjekjen penale të shtetasve shqiptarë që kryejnë vepra korrupsioni jashtë territorit të Shqipërisë, duke përfshirë edhe rastet kur ata janë të paditshëm në vendin ku kanë kryer veprën.",
+            "Prandaj, nëse një shtetas shqiptar kryen korrupsion jashtë Shqipërisë dhe është i paditshëm atje, ligji penal shqiptar mund të zbatohet, dhe ai mund të ndiqet penalisht në Shqipëri për veprën e kryer."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output discusses the general principle of personal jurisdiction over Albanian nationals for crimes abroad, but does not mention the specific exception in Article 6 of the Criminal Code that the condition of dual criminality does not apply to public sector corruption crimes, which is the core claim in the Expected Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input question, addressing the application of Albanian criminal law to a citizen who commits corruption abroad, with no irrelevant statements detected."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Si zgjidhet me rrugë diplomatike përgjegjësia penale e shtetasve të huaj me imunitet?",
+        "expected_output": "Bazuar në nenin 9/a të Kodit Penal, çështja e përgjegjësisë për shtetasit e huaj që kryejnë vepër penale në territorin e Republikës së Shqipërisë dhe që gëzojnë imunitet në bazë të së drejtës ndërkombëtare, zgjidhet me rrugë diplomatike.",
+        "actual_output": [
+            "Përgjegjësia penale e shtetasve të huaj me imunitet zgjidhet me rrugë diplomatike duke u bazuar në marrëveshjet ndërkombëtare dhe në ligjet e vendit pritës. Imuniteti diplomatik është një koncept që mbrojnë përfaqësuesit e shteteve të huaja dhe familjet e tyre nga juridiksioni i vendit pritës.",
+            "Në rastet kur një shtetas i huaj me imunitet është i ngarkuar me një krim, vendi pritës mund të kërkojë nga vendi i tij të origjinës të tërheqë imunitetin, duke lejuar kështu vendin pritës të ndjekë penalitetin. Nëse vendi i origjinës nuk e tërheq imunitetin, vendi pritës mund të kërkojë një zgjidhje diplomatike, siç është kthimi i shtetasit të huaj në vendin e tij të origjinës për t'u përgjigjur për akuzat.",
+            "Gjithashtu, vendet mund të kenë marrëveshje specifike që të trajtojnë situata të tilla, duke përfshirë protokolle për bashkëpunim ligjor dhe ndihmë juridike. Në të gjitha rastet, zgjidhja e përgjegjësisë penale të shtetasve të huaj me imunitet kërkon një qasje të kujdesshme dhe koordinim midis autoriteteve të vendit pritës dhe atyre të vendit të origjinës."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.7,
+                "success": true,
+                "full_reason": "The Actual Output correctly conveys that criminal responsibility of foreign nationals with immunity is resolved through diplomatic channels, which matches the core proposition of the Expected Output. However, it omits the specific reference to Article 9/a of the Criminal Code and the Republic of Albania, which are key factual details in the Expected Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output is perfectly relevant to the input question, with no irrelevant statements detected. The response directly addresses the diplomatic resolution of criminal responsibility for foreign nationals with immunity, fully aligning with the query."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Po sikur një punëdhënës të refuzojë punësimin për shkak të aftësisë së kufizuar? Si zbatohet ndalimi?",
+        "expected_output": "Refuzimi i punësimit për shkak të aftësisë së kufizuar përbën diskriminim të ndaluar sipas Kodit, përveç nëse justifikohet nga një kërkesë e vërtetë dhe profesionale (pika 4). Ndalimi zbatohet duke kërkuar nga punëdhënësi që të sigurojë përshtatjen e arsyeshme të vendit të punës për personat me aftësi të kufizuar (pika 8). Mohimi i kësaj përshtatjeje konsiderohet diskriminim. Në rast mosrespektimi, personi mund të ndjekë procedurën e ankimit sipas ligjit për mbrojtjen nga diskriminimi, ku barra e provës kalon te punëdhënësi (pikat 9 dhe 10).",
+        "actual_output": [
+            "Në rastin kur një punëdhënës refuzon punësimin për shkak të aftësisë së kufizuar, ndalimi zbatohet nëpërmjet disa masave ligjore dhe institucionale. Sipas ligjit, diskriminimi në bazë të aftësisë së kufizuar është i ndaluar dhe personat me aftësi të kufizuar kanë të drejtë të kenë akses në punësim dhe të gëzojnë të njëjtat mundësi si të gjithë punëdhënësit e tjerë.",
+            "Në Shqipëri, Komisioni për Barazi dhe Diskriminim (KBD) është institucioni i cili mbikëqyr dhe zbaton ligjin për barazi dhe diskriminim. Nëse një person me aftësi të kufizuar beson se është diskriminuar nga një punëdhënës, ai mund të paraqesë një ankesë te KBD.",
+            "KBD mund të marrë disa masa, duke përfshirë:",
+            "1. Hetim: KBD mund të hetojë ankesën dhe të mbledhë prova për të determinuar nëse ka pasur diskriminim.",
+            "2. Urdhër për të ndaluar diskriminimin: Nëse KBD konstaton se ka pasur diskriminim, mund të lëshojë një urdhër për të ndaluar diskriminimin dhe për të siguruar që punëdhënësi të respektojë ligjin.",
+            "3. Dënime administrative: KBD mund të imponojë dënime administrative ndaj punëdhënësve që kanë diskriminuar personat me aftësi të kufizuar.",
+            "4. Kthimi i të drejtave: Nëse personi me aftësi të kufizuar është diskriminuar, KBD mund të urdhërojë punëdhënësin të kthejë të drejtat e personit, duke përfshirë të drejtën për punësim.",
+            "Gjithashtu, personat me aftësi të kufizuar mund të kërkojnë mbështetje nga organizatat e shoqërisë civile që punojnë për të promovuar të drejtat e personave me aftësi të kufizuar. Këto organizata mund të ofrojnë këshilla, mbështetje dhe përfaqësim ligjor për personat me aftësi të kufizuar që kanë përjetuar diskriminim."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output mentions general legal protections and the KBD complaint process, but omits the core concepts from Expected Output: that refusal is only allowed if justified by a genuine professional requirement, the requirement for reasonable accommodation, that denial of accommodation is discrimination, and the shift of burden of proof to the employer."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.9444444444444444,
+                "success": true,
+                "full_reason": "The score is 0.94 because the response is highly relevant and directly addresses the user's question about employer refusal due to disability and how the prohibition applies, but it loses a small amount of points due to a minor inaccuracy where it refers to 'employers' instead of 'persons' and is slightly poorly phrased, which detracts from perfect alignment with the input."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Krahaso ndalimin e punës së detyruar (Neni 8) me përjashtimet e saj.",
+        "expected_output": "**Krahasimi i Ndalimit të Punës së Detyruar (Neni 8) me Përjashtimet e tij**\n\nNeni 8 i Kodit të Punës përcakton një ndalim të plotë dhe të pakushtëzuar të punës së detyruar në të gjitha format e saj (pika 1). Puna e detyruar përkufizohet si çdo punë ose shërbim i kërkuar kundër vullnetit të individit, nën kërcënimin e një dënimi (pika 2). Ky ndalim përfshin masa shtrënguese, mobilizim për qëllime ekonomike, disiplinë pune, dënim për pjesëmarrje në grevë, dhe diskriminim racor, shoqëror, kombëtar ose fetar (pika 2, shkronjat a-e).\n\nMegjithatë, neni 8 parashikon tre përjashtime të qarta (pika 3), të cilat nuk konsiderohen punë e detyruar:\n- **a)** Shërbimi ushtarak i kërkuar me ligj për Forcat e Armatosura, i lidhur me punime të karakterit ushtarak.\n- **b)** Dënimi i vendosur nga gjykata, me kusht që personi të mos vihet në shërbim të shtetasve ose personave juridikë privatë (përveç rasteve të parashikuara në pikën 2).\n- **c)** Puna e kërkuar në raste force madhore: lufte, fatkeqësi natyrore (zjarri, përmbytja, uria, tërmeti, epidemia) ose rrethana që rrezikojnë jetën ose kushtet normale të jetesës së popullsisë.\n\n**Përfundim:** Ndalimi i punës së detyruar është i gjerë dhe i rreptë, duke mbuluar çdo formë shtrëngimi. Përjashtimet janë të kufizuara dhe të përcaktuara në mënyrë specifike, duke lejuar vetëm raste të shërbimit ushtarak, dënimit gjyqësor (me kufizime) dhe situatave emergjente të forcës madhore, duke ruajtur kështu ekuilibrin midis mbrojtjes së të drejtave themelore dhe nevojave të jashtëzakonshme të shtetit ose shoqërisë.",
+        "actual_output": [
+            "Neni 8 i Konventës Evropiane për të Drejtat e Njeriut (KEDN) parashikon se \"Askush nuk mund të detyrohet të bëjë punë të detyruar ose të shfrytëzuar\". Ky neni synon të mbrojë individët nga puna e detyruar, e cila mund të jetë një formë e skllavërisë moderne.",
+            "Megjithatë, ky neni ka disa përjashtime të rëndësishme. Përjashtimet e ndalimit të punës së detyruar përfshijnë:",
+            "1. **Puna e detyruar për qëllime publike**: Neni 8 parashikon se puna e detyruar mund të jetë e lejueshme nëse është e nevojshme për qëllime publike, të tilla si mbajtja e rendit publik, mbrojtja e vendit, ose për të plotësuar nevojat e shoqërisë.",
+            "2. **Shërbimi ushtarak**: Shërbimi ushtarak mund të jetë i detyrueshëm në disa vende, por duhet të jetë i bazuar në ligj dhe të jetë i nevojshëm për mbrojtjen e vendit.",
+            "3. **Puna e detyruar në burg**: Personat që janë burgosur mund të detyrohen të bëjnë punë të detyruar si pjesë e dënimit të tyre, por kjo punë duhet të jetë e drejtuar nga autoritetet kompetente dhe të jetë në përputhje me ligjin.",
+            "4. **Puna e detyruar në situata emergjente**: Në situata emergjente, të tilla si katastrofa natyrore ose shpërthim i sëmundjes, mund të jetë e nevojshme të detyrohet puna e detyruar për të mbrojtur jetën dhe shëndetin e njerëzve.",
+            "Në përgjithësi, ndalimi i punës së detyruar dhe përjashtimet e tij synojnë të mbrojë të drejtat e njeriut dhe të parandalojnë shfrytëzimin e individëve, duke garantuar që puna e detyruar të jetë e lejueshme vetëm në situata të caktuara dhe në përputhje me ligjin."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.4,
+                "success": false,
+                "full_reason": "The Actual Output incorrectly attributes the provision to the ECHR instead of the Labor Code, and lists four exceptions (including 'public purposes') instead of the three specific ones in the Expected Output (military service, judicial punishment, force majeure). The core concepts of a broad prohibition with limited exceptions are present, but the legal source and several key details are wrong."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input without any irrelevant statements. It directly compares the prohibition of forced labor (Article 8) with its exceptions, staying fully on topic and providing exactly the information requested."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Cilat rrethana përcaktojnë lidhjen më të ngushtë, si ndikon zgjedhja në mbrojtjen nga dispozitat urdhëruese?",
+        "expected_output": "Rrethanat që përcaktojnë lidhjen më të ngushtë janë tërësia e rrethanave të kontratës së punës, siç parashikohet në paragrafin 3. Nëse palët zgjedhin një ligj tjetër sipas paragrafit 4, kjo zgjedhje nuk mund ta privojë punëmarrësin nga mbrojtja që i sigurojnë dispozitat urdhëruese të ligjit që do të ishte i zbatueshëm në mungesë të zgjedhjes (paragrafi 5). Dispozitat urdhëruese janë ato që, sipas ligjit, nuk mund të cenohen me kontratë në dëm të punëmarrësit.",
+        "actual_output": [
+            "Në kontekstin e ligjeve të Republikës së Shqipërisë, lidhja më e ngushtë ndërmjet palëve mund të përcaktohet nga disa rrethana, duke përfshirë:",
+            "1. **Marrëdhëniet Familjare**: Marrëdhëniet familjare, siç janë ato midis prindërve dhe fëmijëve, bashkëshortëve, etj., mund të jenë një nga rrethanat që përcaktojnë lidhjen më të ngushtë.",
+            "2. **Marrëdhëniet e Afërta**: Marrëdhëniet e afërta, siç janë ato midis vëllezërve dhe motrave, hallëve dhe kunëve, mund të jenë një tjetër rrethana që përcakton lidhjen e ngushtë.",
+            "3. **Marrëdhëniet e Bashkëjetesës**: Marrëdhëniet e bashkëjetesës, siç janë ato midis personave që jetojnë së bashku, mund të jenë një rrethana tjetër që përcakton lidhjen e ngushtë.",
+            "Në lidhje me ndikimin e zgjedhjes në mbrojtjen nga dispozitat urdhëruese, zgjedhja mund të ndikojë në disa mënyra:",
+            "**Zgjedhja e Ligjit**: Zgjedhja e ligjit të zbatueshëm mund të ndikojë në mbrojtjen nga dispozitat urdhëruese, pasi ligjet e ndryshme mund të kenë dispozita të ndryshme për mbrojtjen e të drejtave dhe interesave.",
+            "**Zgjedhja e Forumit**: Zgjedhja e forumit gjyqësor mund të ndikojë në mbrojtjen nga dispozitat urdhëruese, pasi forumet gjyqësore të ndryshme mund të kenë kompetenca dhe procedura të ndryshme për të trajtuar çështjet ligjore.",
+            "**Zgjedhja e Mjeteve Ligjore**: Zgjedhja e mjeteve ligjore mund të ndikojë në mbrojtjen nga dispozitat urdhëruese, pasi mjete të ndryshme ligjore mund të ofrojnë mbrojtje të ndryshme dhe mundësi për të kërkuar drejtësi.",
+            "Në përgjithësi, zgjedhja mund të ndikojë në mbrojtjen nga dispozitat urdhëruese duke ofruar mundësi për të zgjedhur ligjin, forumin dhe mjete ligjore më të përshtatshme për çështjen specifike, duke mundësuar mbrojtjen më efektive të të drejtave dhe interesave."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.2,
+                "success": false,
+                "full_reason": "The Actual Output discusses general circumstances for close connection and choice of law/forum, but does not mention the specific core concepts from Expected Output: the totality of employment contract circumstances (paragraph 3), the rule that choice cannot deprive employee of mandatory protection (paragraph 5), or the definition of mandatory provisions. Thus core concepts are missing."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input question without any irrelevant statements. The response is fully focused on the circumstances that determine the closer connection and how the choice affects protection from mandatory provisions, leaving no room for improvement."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Kushtet e përjashtimit të punëve familjare nga Kodi i Punës.",
+        "expected_output": "Sipas nenit 5, germa “c”, të Kodit të Punës, punët familjare përjashtohen nga fusha e zbatimit të tij nëse kryhen nga bashkëshorti, fëmijët dhe bashkëshortet e tyre, partnerët bashkëjetues, paraardhësit (përfshirë të birësuarit), për aq kohë sa ata jetojnë me punëdhënësin në një ekonomi të përbashkët. Përjashtimi nuk zbatohet nëse provohet se personat që kryejnë punët janë punëmarrës.",
+        "actual_output": [
+            "Sipas Kodit të Punës të Republikës së Shqipërisë, punët familjare janë të përjashtuara nga dispozitat e këtij Kodi. Kushtet e përjashtimit të punëve familjare përcaktohen në nenin 4 të Kodit të Punës, i cili thotë se ky Kod nuk zbatohet për:",
+            "Punëtorët që punojnë në familjet e tyre, nëse puna e tyre nuk ka karakter komercial ose prodhimtar.",
+            "Punëtorët që punojnë në shtëpi, nëse puna e tyre nuk ka karakter komercial ose prodhimtar.",
+            "Përjashtimi i punëve familjare nga Kodi i Punës nënkupton se dispozitat e këtij Kodi nuk zbatohen për personat që punojnë në familjet e tyre ose në shtëpi, nëse puna e tyre nuk ka karakter komercial ose prodhimtar. Ky përjashtim synon të mbrojë të drejtat e punëtorëve që punojnë në sektorin informal dhe të sigurojë që ata të kenë të njëjtat të drejta dhe mbrojtje si punëtorët e tjerë."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.2,
+                "success": false,
+                "full_reason": "The Actual Output incorrectly cites Article 4 instead of Article 5(c), omits the specific family members listed (spouse, children, cohabiting partners, ascendants), and adds a misleading statement about protecting informal workers, which is not in the Expected Output."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.7142857142857143,
+                "success": true,
+                "full_reason": "The score is 0.71 because the actual output contains some relevant information about the conditions of exclusion of family work from the Labor Code, but it also includes statements about protecting and ensuring equal rights for informal sector workers, which are not directly addressing the specific conditions of exclusion, thus reducing the overall relevancy."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job maintaining consistency!"
+            }
+        }
+    },
+    {
+        "input": "Rrugët brenda bashkisë, të përjashtuara nga grupet A, B dhe C, si klasifikohen?",
+        "expected_output": "Rrugët brenda bashkisë që nuk përfshihen në grupet A, B dhe C klasifikohen si rrugë komunale (grupi D).",
+        "actual_output": [
+            "Rrugët brenda bashkisë, të përjashtuara nga grupet A, B dhe C, klasifikohen si rrugë të kategorisë D."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "Both outputs state that roads within the municipality not included in groups A, B, and C are classified as group D. The actual output uses 'rrugë të kategorisë D' while expected uses 'rrugë komunale (grupi D)', but the core proposition is identical."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output contains no irrelevant statements and fully addresses the input question about classification of roads within the municipality that are excluded from groups A, B, and C. Perfect alignment between input and output."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Krahaso karakteristikat minimale të autostradës dhe rrugës interurbane kryesore.",
+        "expected_output": "Bazuar në kontekstin e dhënë, karakteristikat minimale të autostradës (A) dhe rrugës interurbane kryesore (B) krahasohen si më poshtë:\n\n- **Autostrada (A):** Ka karrexhata të pavarura ose të ndara nga trafikndarës të pakapërcyeshëm, secila me të paktën dy korsi lëvizjeje, bankinë të shtruar të mundshme në të majtë dhe korsi emergjence ose bankinë të shtruar në të djathtë. Nuk ka kryqëzime në nivel, është e pajisur me rrethim dhe sisteme asistence për përdoruesin gjatë gjithë gjatësisë, dhe është e rezervuar për disa kategori mjetesh me motor. Për qëndrimin parashikohen zona të caktuara me hyrje e dalje, të pajisura me korsi ngadalësimi dhe shpejtimi.\n\n- **Rruga interurbane kryesore (B):** Gjithashtu ka karrexhata të pavarura ose të ndara nga trafikndarës të pakapërcyeshëm, secila me të paktën dy korsi lëvizjeje dhe bankina të shtruara, pa kryqëzime në nivel. Megjithatë, nuk ka korsi emergjence të detyrueshme, dhe hyrjet janë të koordinuara për objekte anësore. Është e rezervuar për disa kategori mjetesh me motor, por për kategori të tjera të mundshme mjetesh duhet të parashikohen hapësira të përshtatshme. Për qëndrimin parashikohen zona të caktuara me hyrje e dalje, të pajisura me korsi ngadalësimi dhe shpejtimi.\n\n**Dallimi kryesor:** Autostrada ka kërkesa më të larta sigurie dhe infrastrukture, duke përfshirë korsi emergjence, rrethim dhe sisteme asistence, ndërsa rruga interurbane kryesore lejon hyrje të koordinuara për objekte anësore dhe nuk kërkon korsi emergjence të detyrueshme.",
+        "actual_output": [
+            "Karakteristikat minimale të autostradës dhe rrugës interurbane kryesore janë të përcaktuara nga ligjet dhe rregulloret e transportit rrugor në Republikën e Shqipërisë.",
+            "Autostrada:",
+            "Është një rrugë e kategorisë së lartë me akses të kontrolluar.",
+            "Ka një numër të vogël hyrjesh dhe daljesh, të cilat janë të ndërtuara në mënyrë të veçantë për të lejuar hyrjen dhe daljen e automjeteve pa ndërprerë rrjedhën e trafikut.",
+            "Ka një shpejtësi të lejuar më të lartë se rrugët e tjera.",
+            "Është e ndërtuar me dy ose më shumë breza, me një shirit të ndarjes qendrore midis tyre.",
+            "Ka sisteme të avancuara të sigurisë, siç janë sistemet e ndriçimit, sistemet e mbrojtjes nga erërat, etj.",
+            "Rruga interurbane kryesore:",
+            "Është një rrugë që lidh qytete të mëdha dhe qendra të rëndësishme ekonomike.",
+            "Ka një shpejtësi të lejuar më të lartë se rrugët e tjera, por më të ulët se autostradat.",
+            "Ka dy ose më shumë breza, por mund të mos ketë shirit të ndarjes qendrore.",
+            "Ka hyrje dhe dalje të kontrolluara, por jo të tëra të ndërtuara në mënyrë të veçantë.",
+            "Ka sisteme të sigurisë, por mund të mos jenë të avancuara sa ato të autostradave.",
+            "Në përgjithësi, autostradat janë rrugë më të sigurta dhe më të eficiente se rrugët interurbane kryesore, por këto të fundit janë më të zakonshme dhe të përdorura për shkak të rrjetit më të gjerë të tyre."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output lacks specific details from Expected Output such as 'karrexhata të pavarura', 'të paktën dy korsi lëvizjeje', 'bankinë të shtruar', 'korsi emergjence', 'rrethim', 'sisteme asistence', 'pa kryqëzime në nivel', and 'hyrje të koordinuara për objekte anësore'. Instead, it gives generic descriptions like 'akses i kontrolluar' and 'sisteme të avancuara të sigurisë', missing core factual claims."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input without any irrelevant statements, fully focusing on comparing the minimum characteristics of highways and main interurban roads."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Si ndikon përcaktimi i qendrave të banuara në klasifikimin e rrugës interurbane?",
+        "expected_output": "Përcaktimi i qendrave të banuara ndikon drejtpërdrejt në klasifikimin e rrugës interurbane, pasi, sipas përkufizimit në kontekst, \"rrugë interurbane\" është rrugë jashtë qendrave të banuara, ndërsa \"rrugë urbane\" është rrugë brenda një qendre të banuar. Kështu, nëse një zonë përcaktohet si qendër e banuar, rruga që shtrihet brenda saj klasifikohet si urbane dhe jo interurbane.",
+        "actual_output": [
+            "Përcaktimi i qendrave të banuara ndikon në klasifikimin e rrugës interurbane duke përcaktuar nëse një rrugë është interurbane apo jo. Në përgjithësi, një rrugë interurbane është ajo që lidh qendra të banuara të ndryshme, duke kaluar jashtë kufijve të tyre. Klasifikimi i rrugëve interurbane mund të varet nga faktorë të tillë si distanca midis qendrave të banuara, trafiku, dhe rëndësia e rrugës për transportin dhe komunikacionin.",
+            "Në shumë vende, përfshirë dhe Shqipërinë, klasifikimi i rrugëve interurbane bëhet nga autoritetet kompetente, duke përfshirë kriteret e tilla si:",
+            "1. Distancë: Rrugët interurbane lidhin qendra të banuara të ndryshme, duke kaluar një distancë të caktuar midis tyre.",
+            "2. Trafik: Rrugët interurbane zakonisht kanë një trafik më të madh dhe më të dendur se rrugët lokale.",
+            "3. Rëndësia: Rrugët interurbane shpesh janë rrugë të rëndësishme për transportin dhe komunikacionin midis qendrave të banuara.",
+            "Përcaktimi i qendrave të banuara është i rëndësishëm për klasifikimin e rrugëve interurbane, sepse ndikon në përcaktimin e kufijve midis qendrave të banuara dhe rrugëve që i lidhin ato. Nëse një rrugë lidh dy qendra të banuara të ndryshme, por kalon përmes një qendre tjetër të banuar, ajo mund të klasifikohet si rrugë interurbane. Por, nëse rruga kalon vetëm përmes një qendre të banuar, ajo mund të klasifikohet si rrugë lokale.",
+            "Në përgjithësi, klasifikimi i rrugëve interurbane është i rëndësishëm për planifikimin dhe zhvillimin e infrastrukturës rrugore, si dhe për sigurinë dhe efikasitetin e transportit."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.3,
+                "success": false,
+                "full_reason": "The Actual Output discusses general factors like distance, traffic, and importance, but misses the core concept from the Expected Output that a road inside a defined 'qendër e banuar' is classified as 'urbane' and not 'interurbane'. The Expected Output's key logical claim—that the definition directly determines whether a road is urban or interurban based on being inside or outside the settlement—is absent."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 0.8888888888888888,
+                "success": true,
+                "full_reason": "The score is 0.89 because the actual output correctly addresses how the definition of populated centers affects the classification of interurban roads, but it includes two statements about who performs the classification rather than focusing on the definition's impact, which slightly reduces relevancy."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job!"
+            }
+        }
+    },
+    {
+        "input": "Korsi emergjence: çfarë ndodh nëse një ambulancë bllokohet aty?",
+        "expected_output": "KORSI EMERGJENCE është i destinuar për ndalesat e emergjencës dhe për kalimin e mjeteve të ndihmës së shpejtë. Nëse një ambulancë bllokohet aty, ajo nuk mund të lëvizë lirisht për të ofruar ndihmë, gjë që bie ndesh me funksionin e kësaj korsi. Bllokimi pengon qarkullimin e shpejtë të mjeteve të urgjencës dhe rrezikon shërbimin ndaj pacientëve.",
+        "actual_output": [
+            "Nëse një ambulancë bllokohet në një korsë emergjence, situata mund të jetë shumë e vështirë dhe e rrezikshme. Sipas ligjeve dhe rregulloreve të trafikut në Shqipëri, korsi emergjence janë caktuar për të lejuar kalimin e shpejtë të mjeteve emergjente, si ambulanca, policia dhe zjarrfikëset, në situata të urgjencës.",
+            "Nëse një ambulancë bllokohet në një korsë emergjence, mund të ndodhin disa gjëra:",
+            "1. **Ndërprerja e kalimit**: Ambulanca mund të ndërrojë drejtimin dhe të kërkojë një rrugë alternative për të arritur në destinacion.",
+            "2. **Ndihma nga autoritetet**: Policja dhe autoritetet e trafikut mund të ndërhynë për të ndihmuar ambulancën të kalojë dhe për të siguruar që ajo të mund të vazhdojë rrugën e saj.",
+            "3. **Përdorimi i sistemeve të komunikimit**: Ambulanca mund të përdorë sistemet e komunikimit, si radio dhe telefon, për të njoftuar autoritetet dhe për të kërkuar ndihmë.",
+            "4. **Prioriteti i shërbimeve emergjente**: Në situata të tilla, shërbimet emergjente mund të kenë prioritet në trafik, dhe të tjerët mund të duhet të ndalojnë ose të ndërrojnë drejtimin për të lejuar kalimin e ambulancës.",
+            "Është e rëndësishme të theksohet se korsi emergjence janë caktuar për të shpëtuar jetë njerëzore dhe për të siguruar shërbime emergjente të shpejta dhe efektive. Prandaj, është e nevojshme që të gjithë pjesëmarrësit në trafik të respektojnë rregulloret dhe të lejojnë kalimin e mjeteve emergjente."
+        ],
+        "retrieval_context": [
+            "Baza e të dhënave është aktualisht bosh."
+        ],
+        "raw_docs_metadata": [
+            {
+                "content": "Baza e të dhënave është aktualisht bosh.",
+                "metadata": {
+                    "source": "System"
+                }
+            }
+        ],
+        "metrics_evaluation": {
+            "GEval": {
+                "score": 0.4,
+                "success": false,
+                "full_reason": "The Actual Output discusses general consequences of an ambulance being blocked in an emergency lane, but does not include the core concept from the Expected Output that the emergency lane is specifically for emergency stops and rapid vehicle passage, and that blocking it contradicts its function and endangers patient service."
+            },
+            "AnswerRelevancyMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because the actual output perfectly addresses the input question about what happens if an ambulance gets blocked at an emergency scene, with no irrelevant statements detected."
+            },
+            "FaithfulnessMetric": {
+                "score": 1.0,
+                "success": true,
+                "full_reason": "The score is 1.00 because there are no contradictions between the actual output and the retrieval context. The actual output is perfectly faithful to the provided information. Great job maintaining consistency!"
+            }
+        }
+    }
+]

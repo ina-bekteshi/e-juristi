@@ -99,7 +99,7 @@ async def lifespan(app: FastAPI):
         vector_store = Chroma(
             collection_name="AlbanianLegalDocs",
             embedding_function=embeddings,
-            persist_directory="./chroma_db"
+            persist_directory="/app/chroma_db"
         )
         
         raw_chroma_retriever = vector_store.as_retriever(search_kwargs={"k": 5})

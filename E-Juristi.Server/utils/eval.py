@@ -50,7 +50,7 @@ class OpenRouterModel(DeepEvalBaseLLM):
             openai_api_key=OPENROUTER_API_KEY,
             openai_api_base="https://openrouter.ai/api/v1",
             temperature=0,
-            max_tokens=2048, # Increased token buffer for long JSON schemas
+            max_tokens=4068, # Increased token buffer for long JSON schemas
             default_headers={
                 "X-Title": "E-Juristi Evaluation",
             },
@@ -255,7 +255,7 @@ def test_rag_correctness(golden, rag_pipeline):
     }
     
     # 4. FIXES ARRAY FORMAT: Loads old list, appends new item, overwrites file
-    FILE_NAME = "EVALUATIONS.json"
+    FILE_NAME = "EVALUATION.json"
     existing_results = []
 
     if os.path.exists(FILE_NAME) and os.path.getsize(FILE_NAME) > 0:
